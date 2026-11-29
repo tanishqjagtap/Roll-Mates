@@ -88,6 +88,7 @@
     <Compile Include="Assets\Farland Skies\!Core\Scripts\Helpers\Singleton.cs" />
     <Compile Include="Assets\Farland Skies\!Core\Scripts\Demo\CameraOrbitController.cs" />
     <Compile Include="Assets\Farland Skies\Low Poly\Demo\Standart\Scripts\UI\Sliders\TimeSlider.cs" />
+    <Compile Include="Assets\Core Models\LogAnimationController.cs" />
     <Compile Include="Assets\Farland Skies\Low Poly\Demo\Standart\Scripts\UI\TexturesDropdown.cs" />
     <Compile Include="Assets\Farland Skies\Low Poly\Scripts\DotParams\StarsParamsList.cs" />
     <Compile Include="Assets\Farland Skies\!Core\Scripts\Demo\UI\ColorPicker.cs" />

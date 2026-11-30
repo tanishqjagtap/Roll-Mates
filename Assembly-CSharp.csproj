@@ -70,6 +70,7 @@
     <Compile Include="Assets\Farland Skies\Low Poly\Scripts\DotParams\CloudsParam.cs" />
     <Compile Include="Assets\Scripts\Core Mechannics\LogMovement.cs" />
     <Compile Include="Assets\Farland Skies\Low Poly\Scripts\Controllers\SkyboxDayNightCycle.cs" />
+    <Compile Include="Assets\Scripts\Animation\PendulumSwing.cs" />
     <Compile Include="Assets\Farland Skies\Low Poly\Scripts\DotParams\SkyParam.cs" />
     <Compile Include="Assets\Farland Skies\Low Poly\Demo\Standart\Scripts\UI\PropertyToggle.cs" />
     <Compile Include="Assets\Farland Skies\Low Poly\Demo\Standart\Scripts\UI\Buttons\CloudsRotationButton.cs" />

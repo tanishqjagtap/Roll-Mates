@@ -81,6 +81,7 @@
     <Compile Include="Assets\Scripts\Animation\LogRollVisual.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\DotParams\StarsParamsList.cs" />
     <Compile Include="Assets\Scripts\Animation\ObstacleSpinner.cs" />
+    <Compile Include="Assets\Scripts\Core Mechannics\LaunchPad.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Demo\Standart\Scripts\UI\TexturesDropdown.cs" />
     <Compile Include="Assets\Scripts\Core Mechannics\LogBalance.cs" />
     <Compile Include="Assets\Scripts\Core Mechannics\LogCameraFollow.cs" />

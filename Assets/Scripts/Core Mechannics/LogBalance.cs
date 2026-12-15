@@ -39,6 +39,10 @@ public class LogBalance : MonoBehaviour
     // Fired right after the log is put back at its start. Players use it to climb back on.
     public event Action Respawned;
 
+    // Fired when the log reaches a NEW checkpoint (UI can show "Checkpoint!" from this).
+    public event Action<int> CheckpointReached;
+    public int CheckpointIndex => currentCheckpointIndex;
+
     public float ObstacleFallDuration => obstacleFallDuration;
 
     // The log's velocity just before the latest physics step, i.e. before any crash slows it down.
@@ -60,15 +64,42 @@ public class LogBalance : MonoBehaviour
     Vector3 respawnPosition;
     Quaternion respawnRotation;
 
+    // How the log sits relative to the direction it travels, so a checkpoint can put it back
+    // facing the right way no matter which way that part of the channel runs.
+    Quaternion logOffsetFromTravel = Quaternion.identity;
+    int currentCheckpointIndex = -1;
+
     void Awake()
     {
         rb = GetComponent<Rigidbody>();
         movement = GetComponent<LogMovement>();
         respawnPosition = transform.position;
         respawnRotation = transform.rotation;
+
+        Vector3 flatForward = movement.Forward;
+        flatForward.y = 0f;
+        if (flatForward.sqrMagnitude > 0.0001f)
+            logOffsetFromTravel = Quaternion.Inverse(Quaternion.LookRotation(flatForward.normalized, Vector3.up)) * transform.rotation;
     }
 
-    // Checkpoints will call this later.
+    // Called by a Checkpoint when the log passes through it.
+    // Returns false if this checkpoint (or a later one) was already reached.
+    public bool TryActivateCheckpoint(int index, Vector3 position, Vector3 travelDirection)
+    {
+        if (index <= currentCheckpointIndex) return false;
+
+        travelDirection.y = 0f;
+        if (travelDirection.sqrMagnitude < 0.0001f) travelDirection = Vector3.forward;
+
+        currentCheckpointIndex = index;
+        respawnPosition = position;
+        respawnRotation = Quaternion.LookRotation(travelDirection.normalized, Vector3.up) * logOffsetFromTravel;
+
+        CheckpointReached?.Invoke(index);
+        return true;
+    }
+
+    // Sets the restart pose directly.
     public void SetCheckpoint(Vector3 position, Quaternion rotation)
     {
         respawnPosition = position;

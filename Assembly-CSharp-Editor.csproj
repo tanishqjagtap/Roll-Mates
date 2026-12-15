@@ -49,20 +49,20 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.3.11f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\Farland Skies\Low Poly\Shaders\Editor\LowPolyShaderGUI.cs" />
-    <Compile Include="Assets\Farland Skies\Low Poly\Scripts\DotParams\Editor\SkyParamDrawer.cs" />
-    <Compile Include="Assets\Farland Skies\!Core\Scripts\Editor\FarlandSkiesPreferences.cs" />
-    <Compile Include="Assets\Farland Skies\!Core\Scripts\Editor\ParamsReorderableList.cs" />
-    <Compile Include="Assets\Farland Skies\Low Poly\Scripts\DotParams\Editor\CloudsParamDrawer.cs" />
-    <Compile Include="Assets\Farland Skies\Low Poly\Scripts\Controllers\Editor\SkyboxDayNightCycleEditor.cs" />
-    <Compile Include="Assets\Farland Skies\!Core\Scripts\Editor\RateMeDialog.cs" />
-    <Compile Include="Assets\Farland Skies\Low Poly\Scripts\Controllers\Editor\SkyboxControllerEditor.cs" />
-    <Compile Include="Assets\Farland Skies\Low Poly\Scripts\Controllers\Editor\SkyboxControllerPresets.cs" />
-    <Compile Include="Assets\Farland Skies\!Core\Scripts\DotParams\Editor\BaseParamDrawer.cs" />
-    <Compile Include="Assets\Farland Skies\Low Poly\Scripts\DotParams\Editor\CelestialParamDrawer.cs" />
-    <Compile Include="Assets\Farland Skies\!Core\Scripts\Editor\FarlandSkiesEditorUtility.cs" />
-    <Compile Include="Assets\Farland Skies\Low Poly\Scripts\Info\Editor\AssetInfo.cs" />
-    <Compile Include="Assets\Farland Skies\Low Poly\Scripts\DotParams\Editor\StarsParamDrawer.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Shaders\Editor\LowPolyShaderGUI.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\Controllers\Editor\SkyboxDayNightCycleEditor.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\!Core\Scripts\Editor\FarlandSkiesEditorUtility.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\Controllers\Editor\SkyboxControllerEditor.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\!Core\Scripts\DotParams\Editor\BaseParamDrawer.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\DotParams\Editor\StarsParamDrawer.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\!Core\Scripts\Editor\RateMeDialog.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\Controllers\Editor\SkyboxControllerPresets.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\!Core\Scripts\Editor\FarlandSkiesPreferences.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\DotParams\Editor\CelestialParamDrawer.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\Info\Editor\AssetInfo.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\DotParams\Editor\SkyParamDrawer.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\!Core\Scripts\Editor\ParamsReorderableList.cs" />
+    <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\DotParams\Editor\CloudsParamDrawer.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
@@ -1225,12 +1225,12 @@
       <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Editor.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Unity.Timeline">
-      <HintPath>Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
     <Reference Include="Unity.AI.Navigation.Updater">
       <HintPath>Library\ScriptAssemblies\Unity.AI.Navigation.Updater.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.AI.Navigation.Editor">

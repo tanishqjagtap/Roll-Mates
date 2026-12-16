@@ -87,7 +87,6 @@
     <Compile Include="Assets\Scripts\Core Mechannics\LogCameraFollow.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Demo\Standart\Scripts\UI\Buttons\PausetButton.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\DotParams\SunParamsList.cs" />
-    <Compile Include="Assets\Core Models\LogAnimationController.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Demo\Standart\Scripts\UI\Buttons\CloudsRotationButton.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\!Core\Scripts\Demo\UI\ColorPicker.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\DotParams\CelestialParam.cs" />
@@ -100,6 +99,7 @@
     <Compile Include="Assets\Scripts\Core Mechannics\LogBuoyancy.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\DotParams\SkyParamsList.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Demo\Standart\Scripts\Player\SmoothMouseLook.cs" />
+    <Compile Include="Assets\animation\LogCharacterAnimation.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />

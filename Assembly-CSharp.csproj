@@ -53,6 +53,7 @@
     <Compile Include="Assets\Scripts\Core Mechannics\LogObstacleHit.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Demo\Standart\Scripts\UI\TimeText.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Demo\Standart\Scripts\UI\Sliders\TimeSlider.cs" />
+    <Compile Include="Assets\Scripts\Core Mechannics\Obsstacle\LaunchPad.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\Controllers\SkyboxController.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\!Core\Scripts\Demo\UI\BaseColorButton.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\!Core\Scripts\DotParams\DotParamsList.cs" />
@@ -81,7 +82,6 @@
     <Compile Include="Assets\Scripts\Animation\LogRollVisual.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\DotParams\StarsParamsList.cs" />
     <Compile Include="Assets\Scripts\Animation\ObstacleSpinner.cs" />
-    <Compile Include="Assets\Scripts\Core Mechannics\LaunchPad.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Demo\Standart\Scripts\UI\TexturesDropdown.cs" />
     <Compile Include="Assets\Scripts\Core Mechannics\LogBalance.cs" />
     <Compile Include="Assets\Scripts\Core Mechannics\LogCameraFollow.cs" />
@@ -98,6 +98,7 @@
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Demo\Standart\Scripts\UI\Buttons\ResetButton.cs" />
     <Compile Include="Assets\Scripts\Core Mechannics\LogBuoyancy.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Scripts\DotParams\SkyParamsList.cs" />
+    <Compile Include="Assets\Scripts\Core Mechannics\Obsstacle\SpikeRetract.cs" />
     <Compile Include="Assets\Asset store\Farland Skies\Low Poly\Demo\Standart\Scripts\Player\SmoothMouseLook.cs" />
     <Compile Include="Assets\animation\LogCharacterAnimation.cs" />
   </ItemGroup>
